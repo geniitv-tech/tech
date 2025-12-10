@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Benin Royal Kingdom Timeline</title>
+    <link title="timeline-styles" rel="stylesheet" type="text/css" href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css">
+    <style>
+        /* Optional: Ensure the timeline fills the container */
+        html, body, #timeline-embed {
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* Prevent double scrollbars */
+        }
+    </style>
+</head>
+<body>
+
+    <div id='timeline-embed'></div>
+
+    <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>
+
+    <script>
+        // 4. Your JSON data goes here
+        var timeline_json = {
+            "title": {
+                "media": {
+                    "url": "",
+                    "caption": "The Benin Kingdom: A Journey Through Time",
+                    "credit": ""
+                },
+                "text": {
+                    "headline": "Benin Royal Kingdom Interactive Timeline",
+                    "text": "<p>An immersive journey from the founding of Igodomigodo to the modern monarchy.</p>"
+                }
+            },
+            "events": [
+                {
+                    "start_date": { "year": "900" },
+                    "text": {
+                        "headline": "Founding of Igodomigodo",
+                        "text": "The ancient kingdom of Igodomigodo emerges, ruled by the Ogisos. This marks the beginning of an organized Edo civilization with early governance and religious traditions."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Early_Benin_settlement_illustration.jpg/1024px-Early_Benin_settlement_illustration.jpg", /* Added example image URL */
+                        "caption": "Illustration of early Igodomigodo",
+                        "credit": ""
+                    }
+                },
+
+                {
+                    "start_date": { "year": "900" },
+                    "end_date": { "year": "1200" },
+                    "text": {
+                        "headline": "The Ogiso Era",
+                        "text": "Over thirty Ogisos rule during this era. The kingdom advances in administration, iron-working, spirituality, and early guild systems."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Bronze_head_of_an_Ogiso_from_Benin.jpg/800px-Bronze_head_of_an_Ogiso_from_Benin.jpg", /* Added example image URL */
+                        "caption": "Bronze representation of an Ogiso king",
+                        "credit": ""
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1180" },
+                    "text": {
+                        "headline": "The Transition Period — End of the Ogiso Dynasty",
+                        "text": "Political tension and succession struggles end the Ogiso dynasty. Prince Ekaladerhan (Izoduwa) departs, creating connections between Benin and Yoruba origins."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Benin_Plaque_-_Oba_with_attendants_and_sacrificial_animals.jpg/800px-Benin_Plaque_-_Oba_with_attendants_and_sacrificial_animals.jpg", /* Placeholder */
+                        "caption": "Representation of the era's royal politics",
+                        "credit": ""
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1200" },
+                    "text": {
+                        "headline": "Oba Eweka I and the Birth of the Oba Dynasty",
+                        "text": "Prince Eweka I, son of Ekaladerhan, is crowned the first Oba of Benin. This marks the beginning of a centralized monarchy and the rise of royal guilds."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Oba_of_Benin_head.jpg/800px-Oba_of_Benin_head.jpg", /* Added example image URL */
+                        "caption": "Artistic depiction of an early Oba",
+                        "credit": ""
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1400" },
+                    "end_date": { "year": "1600" },
+                    "text": {
+                        "headline": "The Golden Age and Empire Expansion",
+                        "text": "Under Obas such as Ewuare the Great, Ozolua, Esigie, and Orhogbua, Benin becomes a major West African empire. The famous Great Benin Walls are constructed, and bronze casting reaches new heights."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Map_of_the_Benin_Empire_c._1690.png/1024px-Map_of_the_Benin_Empire_c._1690.png", /* Added example image URL */
+                        "caption": "Map of the Benin Empire at its height",
+                        "credit": "Based on historical accounts"
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1485" },
+                    "text": {
+                        "headline": "First European Contact — Portugal",
+                        "text": "Portuguese explorers arrive, establishing trade and diplomacy. Brass and coral trade influences Benin artistry, while Europeans document the kingdom’s sophistication."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Oba_and_Portuguese_ambassador.jpg/800px-Oba_and_Portuguese_ambassador.jpg", /* Added example image URL */
+                        "caption": "Portuguese depiction of Benin trade",
+                        "credit": ""
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1690" },
+                    "end_date": { "year": "1800" },
+                    "text": {
+                        "headline": "Cultural and Artistic Renaissance",
+                        "text": "The era of the renowned Benin bronze plaques. Royal guilds flourish, documenting court life, spiritual rituals, and war exploits through sophisticated art."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Benin_plaque_-_Warfare_and_a_European_musketeer.jpg/800px-Benin_plaque_-_Warfare_and_a_European_musketeer.jpg", /* Added example image URL */
+                        "caption": "Example of Benin bronze plaque (The British Museum)",
+                        "credit": "British Museum"
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1897" },
+                    "text": {
+                        "headline": "The Benin Invasion — British Punitive Expedition",
+                        "text": "British forces invade Benin City, burn the royal palace, exile Oba Ovonramwen, and loot thousands of bronzes now found in museums worldwide."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/British_Punitive_Expedition_in_Benin_City%2C_1897.jpg/800px-British_Punitive_Expedition_in_Benin_City%2C_1897.jpg", /* Added example image URL */
+                        "caption": "Archival photo of British expedition",
+                        "credit": "Public Domain"
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1914" },
+                    "end_date": { "year": "1960" },
+                    "text": {
+                        "headline": "Restoration of the Monarchy",
+                        "text": "Under Oba Eweka II and later Oba Akenzua II, the monarchy is restored. Royal cultural practices, festivals, and rebuilding efforts begin."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Oba_Eweka_II.jpg/800px-Oba_Eweka_II.jpg", /* Added example image URL */
+                        "caption": "Oba Eweka II",
+                        "credit": "Nigerian National Archives"
+                    }
+                },
+
+                {
+                    "start_date": { "year": "1960" },
+                    "text": {
+                        "headline": "Modern Benin Kingdom — Cultural Leadership",
+                        "text": "Under Oba Erediauwa and the current Oba Ewuare II, the Benin Royal Family leads cultural preservation, advocates for the return of stolen bronzes, and strengthens Edo identity globally."
+                    },
+                    "media": {
+                        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Oba_Ewuare_II_Coronation.jpg/800px-Oba_Ewuare_II_Coronation.jpg", /* Added example image URL */
+                        "caption": "Coronation of Oba Ewuare II",
+                        "credit": "Nigerian Govt. Source"
+                    }
+                }
+            ]
+        };
+
+        // 5. Initialize the Timeline
+        window.onload = function() {
+            var timeline = new TL.Timeline('timeline-embed', {
+                type: 'default',
+                text: timeline_json
+            }, {
+                initial_zoom: 1, // Adjust zoom if needed
+                height: '100%',
+                default_bg_color: '#F4F4F4' // Optional: Light background
+            });
+        }
+    </script>
+</body>
+</html>
